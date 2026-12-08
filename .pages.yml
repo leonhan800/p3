@@ -1,0 +1,35 @@
+media:
+  input: assets/images
+  output: /assets/images
+settings:
+  content:
+    merge: true
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: _projects
+    filename: '{primary}.md'
+    view:
+      fields: [title, category, order]
+      primary: title
+    fields:
+      - {name: title, label: Project title, type: string, required: true}
+      - {name: category, label: Category, type: string, required: true}
+      - {name: order, label: Display order, type: number, default: 10, required: true}
+      - {name: year, label: Year, type: number}
+      - {name: thumbnail, label: Cover image, type: image}
+      - {name: tools, label: Tools, type: string, list: true}
+      - {name: model, label: GLB model path, type: string}
+      - {name: report, label: PDF report path, type: string}
+      - {name: body, label: Project content, type: rich-text}
+  - name: site
+    label: Website settings
+    type: file
+    path: _data/site.yml
+    fields:
+      - {name: name, label: Name, type: string}
+      - {name: subtitle, label: Subtitle, type: string}
+      - {name: email, label: Email, type: string}
+      - {name: resume, label: Resume file path, type: string}
+      - {name: linkedin, label: LinkedIn URL, type: string}

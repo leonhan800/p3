@@ -1,0 +1,13 @@
+title: Leon Han
+markdown: kramdown
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope:
+      path: ''
+      type: projects
+    values:
+      layout: project
+exclude: [README.md, PROJECT-TEMPLATE.md, .pages.yml]
