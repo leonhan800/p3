@@ -1,13 +1,23 @@
+
 title: Leon Han
+url: "https://leonhan800.github.io"
+baseurl: "/p3"
+
 markdown: kramdown
+
 collections:
   projects:
     output: true
     permalink: /projects/:name/
+
 defaults:
   - scope:
-      path: ''
+      path: ""
       type: projects
     values:
       layout: project
-exclude: [README.md, PROJECT-TEMPLATE.md, .pages.yml]
+
+exclude:
+  - README.md
+  - PROJECT-TEMPLATE.md
+  - .pages.yml
